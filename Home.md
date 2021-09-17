@@ -1,8 +1,8 @@
 Welcome to the caAnalysisCodes wiki!
 
-This is a general overview of the entire set of codes
-Scripts (usually for batch processing across sessions, runs) are named as "run*.m"
-Functions are named as "do*.m" "compute*.m"
+* This is a general overview of the entire set of codes
+* Scripts (usually for batch processing across sessions, runs) are named as "run*.m"
+* Functions are named as "do*.m" "compute*.m"
 
 # Preprocessing & Extract time series
 * runInitPreproc_CNMFE.m
