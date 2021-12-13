@@ -11,6 +11,8 @@ Welcome to the caAnalysisCodes wiki!
 # Preprocessing & Extract time series
 * runInitPreproc_CNMFE.m
   * Initial preprocessing (spatial downsampling and motion correction) before cell segmentation using CNMF-e
+  * doSpatialDS : spatial downsampling
+  * doMotionCorrection
 * runConcatAllRuns.m
   * Call "doConcatRuns.m" to concatenate all the preprocessed runs
 * runSourceExtraction_CNMFE.m
@@ -26,6 +28,8 @@ Welcome to the caAnalysisCodes wiki!
   * Save sorted time series for each cell and condition to BPM_ts_tML.mat
 * runSaveCaTS_DFLsorted.m
   * Save sorted time series for each cell and movie to DFL_ts_tML.mat
+* doRegisterSession.m
+  * Compute the translational (x and y) shifts in pixels between daily sessions and the reference session
 
 # Analyses of time series and eye signal
 Mostly "analCa_*.m"
