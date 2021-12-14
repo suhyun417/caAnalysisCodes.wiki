@@ -1,4 +1,4 @@
-modified 9/17/21
+modified 12/14/21
 
 ***
 
@@ -30,6 +30,8 @@ Welcome to the caAnalysisCodes wiki!
   * Save sorted time series for each cell and movie to DFL_ts_tML.mat
 * doRegisterSession.m
   * Compute the translational (x and y) shifts in pixels between daily sessions and the reference session
+* doAssembleCellCenterInfoAcrossSession.m
+  * Extract cells across daily sessions by pooling the center coordinates (position in the given FOV) in the pixel space, after applying shifts computed from doRegisterSession. Spits out the cell identities across sessions in FOV pixel space for a series of sessions collected using a given FOV.
 
 # Analyses of time series and eye signal
 Mostly "analCa_*.m"
