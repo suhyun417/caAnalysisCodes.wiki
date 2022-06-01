@@ -39,8 +39,8 @@ Welcome to the caAnalysisCodes wiki!
   * Motion correction template of the first session will be used as the reference image
   * Motion correction template of the following sessions will be aligned to the reference image
   * normcorre.m will be used to perform alignment between two 2D images
-* NoRMCorre uses DFT upscaling methods so essentially the actual 2D alignment algorithm is DFT upscaling based on cross-correlation. So I could use the DFT package directly.
-* But, NoRMCorre package has some useful additional things such as patch-based (piecework) approach where they split the FOV into multiple patches (and further into sub-patches), so decided to use the NoRMCorre package
+  * NoRMCorre uses DFT upscaling methods so essentially the actual 2D alignment algorithm is DFT upscaling based on cross-correlation. So I could use the DFT package directly.
+  * But, NoRMCorre package has some useful additional things such as patch-based (piecework) approach where they split the FOV into multiple patches (and further into sub-patches), so decided to use the NoRMCorre package
   * After the registration, instead of applying the shifts to the images/frames directly, the shifts will be saved in each preproc directory
   * Then the shifts can be applied to "neuron.A" after reshaping it into the same 2D size
   * In the end, what I need is:
