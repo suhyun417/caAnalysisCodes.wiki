@@ -1,5 +1,4 @@
-*aa
-**aa
-#a
-#*aa
-#**bb
+2022/06/01 Working on selecting cells
+*applying SNR
+** a code to pull out all the sessions "neuron" struct and SNRs
+** then from the gathered data see how the SNR distributed across sessions
