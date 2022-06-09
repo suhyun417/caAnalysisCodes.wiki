@@ -1,0 +1,6 @@
+2022/06/07 Working on selecting cells
+* a code to pull out all the sessions "neuron" struct and SNRs, PNRs
+** runSaveCellQC.m
+*** SNRs and PNRs per each run?
+*** is it about source extraction? or about cells with good signal? Maybe that doesn't even matter. Those two are related in un-solvable way.
+** then from the gathered data see how the cell QC measures are distributed across sessions
