@@ -37,9 +37,11 @@ Welcome to the caAnalysisCodes wiki!
   * Use rigid-body registration in NoRMCorre toolbox
   * Save the shifts for each FOV of each animal (e.g. Tabla_FOV1_shifts.mat)
 * doAssembleCellCenterInfoAcrossSession.m
-  * Extract cells across daily sessions by pooling the center coordinates (position in the given FOV) in the pixel space, after applying shifts computed from doRegisterSession. 
+  * Extract cells across daily sessions
+  * Pool the center coordinates (position in the given FOV) in the pixel space, after applying shifts computed from doRegisterSession. 
   * Save the cell identities across sessions in FOV pixel space for a series of sessions collected from a given FOV: e.g. Tabla_FOV1_stackedCenter.mat
-
+* runSaveCellQC.m
+  * Load each session and save the SNR, PNR, number of cells, etc.
 
 * getValidIndCell_Max.m
   * Excluding Max's cells where the FOV included inner cannula and edge of the lens, this script saves the indices of cells that are valid for each session
