@@ -1,14 +1,13 @@
 2022/08/29 longitudinal registration
-* doRegisterSession.m 
- - Function performing longitudinal registration
- - Load reference image
- - For each following sessions
-   - load session image
-   - perform the rigid-body registration
-   - save the shifts (and registration parameters and other outcomes)
-   - for each animal and each FOV (Tabla_FOV1_shifts.mat)
-* doAssembleCellCenterInfoAcrossSessions.m 
- - to extract cells across daily sessions using the shifts
+* Temp_registerSession.m (THIS HAS BEEN SPLIT INTO TWO FUNCTIONS ABOVE: BELOW EXPLANATION REQUIRES REVISION)
+  * After the registration, instead of applying the shifts to the images/frames directly, the shifts will be saved in each preproc directory
+  * Then the shifts can be applied to "neuron.A" after reshaping it into the same 2D size
+  * In the end, what I need is:
+    * Cell indices across days and the correspondence
+    * Comparison of cell locations
+      * Possibly relative to the reference image? Summation of all the images?
+    * Eye-balling of 20191113/20191114/20191116 : some cells movie responses were similar across sessions, but some cells from seemingly same location did not show the same responses. Some functional measures need to be evaluated.
+
 % - Maybe it's better to pool in the pixel space. imagine a grid in n x n pixel
 % resolution (e.g. 3 pixels? I can choose the criterion) and make a list of
 % grid in columnar way. Then gather cell IDs from the REF and SES 
