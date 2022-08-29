@@ -1,0 +1,40 @@
+2022/08/29 longitudinal registration
+* doRegisterSession.m 
+ - Function performing longitudinal registration
+ - Load reference image
+ - For each following sessions
+   - load session image
+   - perform the rigid-body registration
+   - save the shifts (and registration parameters and other outcomes)
+   - for each animal and each FOV (Tabla_FOV1_shifts.mat)
+* doAssembleCellCenterInfoAcrossSessions.m 
+ - to extract cells across daily sessions using the shifts
+% - Maybe it's better to pool in the pixel space. imagine a grid in n x n pixel
+% resolution (e.g. 3 pixels? I can choose the criterion) and make a list of
+% grid in columnar way. Then gather cell IDs from the REF and SES 
+% 3. Some kind of cell sorting/exclusion need to be done to exclude
+% non-valid sources (e.g. not circular, too low SNR/PNR). 
+%   Example (from Sources2D.m):
+%       nA = sqrt(sum(obj.A.^2));
+%       nr = length(nA);
+%       K = size(obj.C, 1);
+%       % order neurons based on its circularity
+%       tmp_circularity = zeros(K,1);
+%       for m=1:K
+%           [w, r] = nnmf(obj.reshape(obj.A(:, m),2), 1);
+%           ky = sum(w>max(w)*0.3);
+%           kx = sum(r>max(r)*0.3);
+%           tmp_circularity(m) = abs((kx-ky+0.5)/((kx+ky)^2));
+%       end
+%       [~, srt] = sort(tmp_circularity, 'ascend');
+% 0. The cell exclusion can be done first before pooling cells across days.
+% 0. So from now on we will always load the valid cell index computed from
+% the above code #3 and apply that to the time series etc. Dealing with
+% indices will be tricky and requires extra attention.
+
+2022/06 cell selection
+* a code to pull out all the sessions "neuron" struct and SNRs, PNRs
+** runSaveCellQC.m
+*** SNRs and PNRs per each run?
+*** is it about source extraction? or about cells with good signal? Maybe that doesn't even matter. Those two are related in un-solvable way.
+** then from the gathered data see how the cell QC measures are distributed across sessions
