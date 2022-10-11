@@ -1,5 +1,5 @@
 2022/08/29 longitudinal registration
-* Temp_registerSession.m (THIS HAS BEEN SPLIT INTO TWO FUNCTIONS ABOVE: BELOW EXPLANATION REQUIRES REVISION)
+* Temp_registerSession.m (BELOW EXPLANATION REQUIRES REVISION)
   * After the registration, instead of applying the shifts to the images/frames directly, the shifts will be saved in each preproc directory
   * Then the shifts can be applied to "neuron.A" after reshaping it into the same 2D size
   * In the end, what I need is:
