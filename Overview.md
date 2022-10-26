@@ -36,18 +36,24 @@ Welcome to the caAnalysisCodes wiki!
   * Motion correction template of the following sessions will be aligned to the reference image
   * Use rigid-body registration in NoRMCorre toolbox
   * Save the shifts for each FOV of each animal (e.g. Tabla_FOV1_shifts.mat)
+* doAssembleCellAcrossSession.m
+  * Save the correspondence between cell IDs across daily sessions for a given FOV using the shifts saved in SUBJ_FOV#_shifts.mat
+  * Load the spatial component (neuron.A) from each session, then apply spatial smoothing (medfilt2), apply threshold (0.2), apply shifts, then assign the cell ID to the selected (above threshold) indices of the image matrix. Save this cell ID spatial component matrix for each session (cellAcrossDay(iSession).stackCell).
+  * Start from cell 1 of session 1, gather the cell ID from each session from the corresponding spatial location from the matrix saved above.  If there is at least one cell matched to the location of this particular cell, record the cell ID(s) in a separate matrix (cellIDAcrossDay).
+  * Results are saved as SUBJ_FOV#_cellAcrossDay.mat
 * doAssembleCellCenterInfoAcrossSession.m
   * Extract cells across daily sessions
   * Pool the center coordinates (position in the given FOV) in the pixel space, after applying shifts computed from doRegisterSession. 
   * Save the cell identities across sessions in FOV pixel space for a series of sessions collected from a given FOV: e.g. Tabla_FOV1_stackedCenter.mat
-* runSaveCellQC.m
-  * Load each session and save the SNR, PNR, number of cells, etc.
-
 * getValidIndCell_Max.m
   * Excluding Max's cells where the FOV included inner cannula and edge of the lens, this script saves the indices of cells that are valid for each session
   * This is just one-time running script
   * validIndCells.mat is saved in each of the main procdata_session directory
-
+* runSaveCellQC.m
+  * Load each session and save the SNR, PNR, and indices for valid cells based on spatial component criteria etc.
+  * Two criteria on the spatial component
+    1. localized enough (to get an output from neuron.get_contours) at the level of top 20% of the spatial component (neuron.A)
+    2. near the edge of the FOV or the cannula (in case of Max: use the indices saved from "getValidIndCell_Max.m")
 
 # Analyses of time series and eye signal
 Mostly "analCa_*.m"
