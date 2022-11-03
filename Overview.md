@@ -50,7 +50,7 @@ Welcome to the caAnalysisCodes wiki!
   * This is just one-time running script
   * validIndCells.mat is saved in each of the main procdata_session directory
 * runSaveCellQC.m
-  * Load each session and save the SNR, PNR, and indices for valid cells based on spatial component criteria etc.
+  * Load each session and save the SNR, PNR, variance of noise (neuron.C_raw - neuron.C), and indices for valid cells based on spatial component criteria etc.
   * Two criteria on the spatial component
     1. localized enough (to get an output from neuron.get_contours) at the level of top 20% of the spatial component (neuron.A)
     2. near the edge of the FOV or the cannula (in case of Max: use the indices saved from "getValidIndCell_Max.m")
