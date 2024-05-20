@@ -1,4 +1,4 @@
-modified 2022/11/03
+modified 2024/05/20
 
 ***
 
@@ -79,9 +79,14 @@ Mostly "genFig*.m"
   * genFig_stimSortedTS_BPM.m
   * genFig_stimSortedTS_DFL.m
 * genFig_functionalMapFOV.m
-* genFig_Lntalk.m
+* genFig_LNtalk.m
 * genFig_dataMining_DFL.m
   * Digging DFL data to get something
+* genFig_2022SFN.m
+* genFig_fig2.m
+  * Visualization of the consistency across trials and sessions
+* genFig_registerSession.,
+  * Visualization of the registration across sessions (histogram of registered cells etc.)
 
 
 # Doxycycline related
