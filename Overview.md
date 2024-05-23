@@ -1,4 +1,4 @@
-modified 2024/05/20
+modified 2024/05/23
 
 ***
 
@@ -83,9 +83,24 @@ Mostly "genFig*.m"
 * genFig_dataMining_DFL.m
   * Digging DFL data to get something
 * genFig_2022SFN.m
-* genFig_fig2.m
+* genFig_responseConsistenty.m
+  * To visualize the response consistency over trials or sessions
+  * focus on finding the most effective way to show consistency of 
+    * example neurons, populations
+    * over different timescale
+    * over different aspects, e.g. selectivity, fluctuations, etc.
+* genFig_registerSessions_FOVs.m
+  * plotting extracted sources from each day
+  * plotting FOV with superimposed daily extracted sources 
+  * entire population of cells 
+* genFig_registerSessions_cellTrackingResults.m
+  * plotting cell tracking results. histogram of tracked cells over time (sessions, days)
+  * mapping the tracked duration over the FOV
+* genFig_exampleFOV_TS.m
+  * generated figure of example FOV and calcium traces
+* genFig_fig2.m (now obsolete)
   * Visualization of the consistency across trials and sessions
-* genFig_registerSession.,
+* genFig_registerSessions.m (now obsolete)
   * Visualization of the registration across sessions (histogram of registered cells etc.)
 
 
