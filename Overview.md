@@ -1,4 +1,4 @@
-modified 2024/05/23
+modified 2024/06/04
 
 ***
 
@@ -69,7 +69,10 @@ Mostly "analCa_*.m"
 * analCa_ttestBPM.m
 * analCa_coherogram.m : unfinished
 * analCa_pupilSignal.m
-	
+* analCa_acrossSessionCells_ResponseLevel_BPMDFLRS.m
+  * For each neuron, compute the response level (mean response before normalization) and noise level for each condition
+  * Use the cell registration matrix to perform the analysis on the entire population
+  * Save the results as "SUBJ_FOV#_cellAcrossDay_responseLevel.mat" 	
 
 # Plotting (and playing) of high-level results
 Mostly "genFig*.m"
