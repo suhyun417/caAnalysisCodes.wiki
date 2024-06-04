@@ -42,7 +42,7 @@ Welcome to the caAnalysisCodes wiki!
   * Start from cell 1 of session 1, gather the cell ID from each session from the corresponding spatial location from the matrix saved above.  If there is at least one cell matched to the location of this particular cell, record the cell ID(s) in a separate matrix (cellIDAcrossDay).
   * During the process, criteria on the validity of cells (based on spatial cluster, fov outlier, SNR, invalid cell list that are saved in the struct "infoCells" in "Tabla_FOV1_cellQC.mat") are applied
   * Results are saved as SUBJ_FOV#_cellAcrossDay.mat (this final matrix already reflects the criteria from cell QC) 
-* doAssembleCellCenterInfoAcrossSession.m
+* doAssembleCellCenterInfoAcrossSessions.m
   * Extract cells across daily sessions
   * Pool the center coordinates (position in the given FOV) in the pixel space, after applying shifts computed from doRegisterSession. 
   * Save the cell identities across sessions in FOV pixel space for a series of sessions collected from a given FOV: e.g. Tabla_FOV1_stackedCenter.mat
