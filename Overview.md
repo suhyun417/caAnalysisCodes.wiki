@@ -36,11 +36,12 @@ Welcome to the caAnalysisCodes wiki!
   * Motion correction template of the following sessions will be aligned to the reference image
   * Use rigid-body registration in NoRMCorre toolbox
   * Save the shifts for each FOV of each animal (e.g. Tabla_FOV1_shifts.mat)
-* doAssembleCellAcrossSession.m
+* doAlignCellsAcrossSessions.m
   * Save the correspondence between cell IDs across daily sessions for a given FOV using the shifts saved in SUBJ_FOV#_shifts.mat
   * Load the spatial component (neuron.A) from each session, then apply spatial smoothing (medfilt2), apply threshold (0.2), apply shifts, then assign the cell ID to the selected (above threshold) indices of the image matrix. Save this cell ID spatial component matrix for each session (cellAcrossDay(iSession).stackCell).
   * Start from cell 1 of session 1, gather the cell ID from each session from the corresponding spatial location from the matrix saved above.  If there is at least one cell matched to the location of this particular cell, record the cell ID(s) in a separate matrix (cellIDAcrossDay).
-  * Results are saved as SUBJ_FOV#_cellAcrossDay.mat
+  * During the process, criteria on the validity of cells (based on spatial cluster, fov outlier, SNR, invalid cell list that are saved in the struct "infoCells" in "Tabla_FOV1_cellQC.mat") are applied
+  * Results are saved as SUBJ_FOV#_cellAcrossDay.mat (this final matrix already reflects the criteria from cell QC) 
 * doAssembleCellCenterInfoAcrossSession.m
   * Extract cells across daily sessions
   * Pool the center coordinates (position in the given FOV) in the pixel space, after applying shifts computed from doRegisterSession. 
